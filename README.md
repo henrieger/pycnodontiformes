@@ -1,11 +1,5 @@
 # Revisiting phylogenetic relationships of Pycnodontiformes: New insights from Bayesian inference
 
-[![DOI](https://zenodo.org/badge/1327770565.svg)](https://doi.org/10.5281/zenodo.24516340)
-
-Vítor P. G. Costa, [Henrique L. Rieger](https://github.com/henrieger), Tito Aureliano, Aline M. Ghilardi, [Gustavo A. Ballen](https://github.com/gaballench)
-
----
-
 This repository contains scripts, data and results used in the [paper](<>) for Bayesian phylogenetic inference and divergence-time estimation (DTE) of pycnodontiform fishes. Directories are supposed to be run sequentially (from `00_*` to `02_*`), as steps down the line require outputs from previous steps. Each directory is divided into a `combined` and `partitioned` subdirectory, for the analyses considering a single partition of the data and 9 morphological partitions, respectively (see the main document).
 
 Many files in the repository are outputs from software and are presented as to provide verifiable and reproducible results for this work, but a cleanup of these is recommended for each step. Each directory will therefore have a `clean.sh` that erases all generated files for new analyses to be run, maintaining only data and scripts. Use with caution.
